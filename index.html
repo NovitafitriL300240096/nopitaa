@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Identitas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Form Identitas</h2>
+
+    <form method="POST" id="formIdentitas" action="proses.php">
+
+        <div class="form-group">
+            <label>Nama Lengkap</label>
+            <input type="text" name="nama" id="nama">
+            <div class="error" id="errorNama"></div>
+        </div>
+
+        <div class="form-group">
+            <label>NIM</label>
+            <input type="text" name="nim" id="nim">
+            <div class="error" id="errorNim"></div>
+        </div>
+
+        <div class="form-group">
+            <label>Program Studi</label>
+            <select name="prodi" id="prodi">
+                <option value="">-- Pilih Prodi --</option>
+                <option value="Teknik Informatika">Teknik Informatika</option>
+                <option value="Sistem Informasi">Sistem Informasi</option>
+                <option value="Teknik Komputer">Teknik Komputer</option>
+            </select>
+            <div class="error" id="errorProdi"></div>
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" name="email" id="email">
+            <div class="error" id="errorEmail"></div>
+        </div>
+
+        <div class="form-group">
+            <label>Alamat</label>
+            <textarea name="alamat" id="alamat"></textarea>
+            <div class="error" id="errorAlamat"></div>
+        </div>
+
+        <button type="submit" class="btn">Simpan</button>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
